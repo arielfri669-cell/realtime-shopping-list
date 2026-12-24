@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "name": "Browser add synchronizes to second tab",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser edit synchronizes",
+      "status": "PASS"
+    },
+    {
+      "name": "Purchase toggle synchronizes",
+      "status": "PASS"
+    },
+    {
+      "name": "390px viewport has no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload restores shared list",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser delete synchronizes",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
