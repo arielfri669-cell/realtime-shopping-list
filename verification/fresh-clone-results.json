@@ -1,0 +1,11 @@
+{
+  "project": "realtime-shopping-list",
+  "clone": "PASS",
+  "commit": "ac373064b14646b93a6c642b5180548af5413d3c",
+  "install": [
+    "server",
+    "client"
+  ],
+  "clientBuild": "PASS",
+  "privateFilesExcluded": "PASS"
+}
